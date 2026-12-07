@@ -1,4 +1,4 @@
-## Hi, I’m Lucas Caridade 👋
+## Hi, I’m Lucas 👋
 
 I’m a final-year MSc student in **Bioinformatics and Computational Biology** at the University of Porto in Portugal.
 
